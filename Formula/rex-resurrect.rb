@@ -1,8 +1,8 @@
 class RexResurrect < Formula
   desc "Save Rex sessions, windows, panes and folders; offer to restore them"
   homepage "https://github.com/dhanesh/rex-resurrect"
-  url "https://github.com/dhanesh/rex-resurrect/releases/download/v0.1.7/rex-resurrect.tar.gz"
-  sha256 "39b5508b02bb1d5382f70eb2dbefff56e189867651d0f2add53f0c3540e23ca6"
+  url "https://github.com/dhanesh/rex-resurrect/releases/download/v0.1.8/rex-resurrect.tar.gz"
+  sha256 "d04fedb93cff0b59d424586773879bc8f82f377a81e030501678d310f2893c4b"
   license "MIT"
 
   def install
